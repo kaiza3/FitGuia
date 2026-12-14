@@ -155,3 +155,45 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+-
+
+# Variables de entorno y credenciales (crítico)
+.env
+.env.*
+*.key
+*.pem
+id_rsa
+credentials.json
+config.local.*
+config.dev.*
+
+# Dependencias y compilaciones (Node / Web / Java / Python)
+node_modules/
+dist/
+build/
+target/
+*.jar
+*.war
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+vendor/
+
+# Bases de datos locales y copias de seguridad
+*.sqlite
+*.sqlite3
+*.db
+dump.sql
+backup/
+
+# IDEs y sistema operativo
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+*.log
