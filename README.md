@@ -1,4 +1,4 @@
-# FitGuia
+
 # FitGuía
 
 Plataforma SaaS de gestión integral diseñada para entrenadores personales autónomos.
